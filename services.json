@@ -1,6 +1,6 @@
 {
-  "version": "202610031147",
-  "generated": "2026-10-03T11:47:35.848484Z",
+  "version": "202610131342",
+  "generated": "2026-10-13T13:42:05.519666Z",
   "services": [
     {
       "id": "bht_sussex_bht_eastbourne_advice_2",
@@ -8,6 +8,7 @@
       "agency": "BHT Sussex",
       "category": "Advice",
       "address": "Highlight House, 8 St Leonards Road, Eastbourne, BN21 3UH",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7705871,
         "lng": 0.2808708
@@ -61,6 +62,7 @@
       "agency": "CGL",
       "category": "Substance Misuse",
       "address": "5 North St, Eastbourne BN21 3HG",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.76831322,
         "lng": 0.2893821975
@@ -112,6 +114,7 @@
       "agency": "CGL",
       "category": "Substance Misuse",
       "address": "Lift House, 6 St Leonard's Rd, Eastbourne BN21 3UH",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7705365,
         "lng": 0.2800246
@@ -150,6 +153,7 @@
       "agency": "Citizens Advice",
       "category": "Advice",
       "address": "Highlight House, 8 St Leonard's Rd, Eastbourne BN21 3UH",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7705303,
         "lng": 0.2804913
@@ -188,6 +192,7 @@
       "agency": "DWP",
       "category": "Employment",
       "address": "St Annes House, 2 St Anne's Rd, Eastbourne BN21 3XX",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.77167863,
         "lng": 0.2817676821
@@ -235,6 +240,7 @@
       "agency": "East Sussex County Council - Connect to Work",
       "category": "Advice",
       "address": "Countywide",
+      "area": "",
       "coordinates": {
         "lat": 50.76924972,
         "lng": 0.2799044807
@@ -277,6 +283,7 @@
       "agency": "Eastbourne Borough Council Housing Needs Team",
       "category": "Accommodation",
       "address": "1 Grove Road, Eastbourne, BN21 4TJ",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7687727,
         "lng": 0.2790133
@@ -317,6 +324,7 @@
       "agency": "Food4Thought",
       "category": "Food",
       "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7744982809049,
         "lng": 0.296796612552069
@@ -336,6 +344,7 @@
       "agency": "Feedbourners",
       "category": "Food",
       "address": "69 Terminus Road, Eastbourne, BN21 3NJ",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7685721810407,
         "lng": 0.284338868425049
@@ -358,6 +367,7 @@
       "agency": "Foodbank",
       "category": "Advice",
       "address": "St Richard's Church Centre, Priory Road/Etchingham Road\nBN23 7AX",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7958781,
         "lng": 0.314195
@@ -381,6 +391,7 @@
       "agency": "Foodbank",
       "category": "Advice",
       "address": "Langney community centre Etchinham Rd BN23 7DX",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.797059,
         "lng": 0.3129473
@@ -404,6 +415,7 @@
       "agency": "Foodbank",
       "category": "Advice",
       "address": "St Elisabeth's Church Centre, 268 Victoria Drive, BN20 8QX",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7835892,
         "lng": 0.2543436
@@ -426,6 +438,7 @@
       "agency": "Foodbank",
       "category": "Advice",
       "address": "All Souls Church Hall, Wellesley Rd, BN21 3RJ",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7706719,
         "lng": 0.2880827
@@ -448,6 +461,7 @@
       "agency": "Foodbank",
       "category": "Advice",
       "address": "Gateway Christian Centre, 66-70 Lottbridge Drive, BN22 9PB",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.8001566,
         "lng": 0.2794442
@@ -470,6 +484,7 @@
       "agency": "Foodbank",
       "category": "Cafe",
       "address": "St Elisabeth's Church Centre, 268 Victoria Drive, BN20 8QX",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.78359,
         "lng": 0.2544894
@@ -492,6 +507,7 @@
       "agency": "Foodbank",
       "category": "Cafe",
       "address": "All Souls Church Hall, Wellesley Rd, BN21 3RJ",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7705878,
         "lng": 0.2878899
@@ -514,6 +530,7 @@
       "agency": "Foodbank",
       "category": "Cafe",
       "address": "Gateway Christian Centre, 66-70 Lottbridge Drive, BN22 9PB",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.80016,
         "lng": 0.2797563
@@ -536,6 +553,7 @@
       "agency": "Foodbank",
       "category": "Food",
       "address": "Langney community centre Etchinham Rd BN23 7DX",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7971471,
         "lng": 0.3134077
@@ -559,6 +577,7 @@
       "agency": "Foodbank",
       "category": "Food",
       "address": "St Elisabeth's Church Centre, 268 Victoria Drive, BN20 8QX",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.78359,
         "lng": 0.25464
@@ -581,6 +600,7 @@
       "agency": "Foodbank",
       "category": "Food",
       "address": "All Souls Church Hall, Wellesley Rd, BN21 3RJ",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7704301,
         "lng": 0.2880694
@@ -603,6 +623,7 @@
       "agency": "Foodbank",
       "category": "Food",
       "address": "Gateway Christian Centre, 66-70 Lottbridge Drive, BN22 9PB",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.8001583,
         "lng": 0.2800167
@@ -625,6 +646,7 @@
       "agency": "Foodbank",
       "category": "Food",
       "address": "St Saviour's Church, South Street, BN21 4UT",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.76617039,
         "lng": 0.282891411
@@ -647,6 +669,7 @@
       "agency": "Foodbank",
       "category": "Food Voucher",
       "address": "St Richard's Church Centre, Priory Road/Etchingham Road\nBN23 7AX",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7958862,
         "lng": 0.3146569
@@ -670,6 +693,7 @@
       "agency": "Havens Community Hub",
       "category": "Meals",
       "address": "Hillcrest Community Center, Bay Vue Road, Newhaven, BN9 9LH",
+      "area": "lewes",
       "coordinates": {
         "lat": 50.7911539890394,
         "lng": 0.049313013493426
@@ -713,6 +737,7 @@
       "agency": "Havens Community Hub",
       "category": "Food",
       "address": "Havens Community Hub, 2a Thompson Road, Newhaven, BN9 0RS",
+      "area": "lewes",
       "coordinates": {
         "lat": 50.8054799539137,
         "lng": 0.06681181840782
@@ -766,6 +791,7 @@
       "agency": "Kingdom Way Trust",
       "category": "Refreshments",
       "address": "The Way, 91-93 Seaside Road, Eastbourne, BN21 3PL",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7682741,
         "lng": 0.2912615
@@ -793,6 +819,7 @@
       "agency": "Langney Community Centre",
       "category": "Cafe",
       "address": "Langney community centre Etchinham Rd BN23 7DX",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7972721,
         "lng": 0.3128347
@@ -818,6 +845,7 @@
       "agency": "Langney Community Centre",
       "category": "Clothing",
       "address": "Langney community centre Etchinham Rd BN23 7DX",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7971941,
         "lng": 0.3131307
@@ -860,6 +888,7 @@
       "agency": "Langney Community Centre",
       "category": "Food",
       "address": "Langney community centre Etchinham Rd BN23 7DX",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7971466,
         "lng": 0.313408
@@ -886,6 +915,7 @@
       "agency": "Langney Community Centre",
       "category": "Tech Access",
       "address": "Langney community centre Etchinham Rd BN23 7DX",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7973314,
         "lng": 0.3132722
@@ -909,6 +939,7 @@
       "agency": "Lewes District Churches HOMELINK",
       "category": "Advice",
       "address": "Lewes based office",
+      "area": "lewes",
       "coordinates": {
         "lat": 50.87416895,
         "lng": 0.01509720722
@@ -945,6 +976,7 @@
       "agency": "Lewes Open Door",
       "category": "Signposting",
       "address": "Kings Church, Unit 3, Brooks Rd, Lewes, BN7 2BY",
+      "area": "lewes",
       "coordinates": {
         "lat": 50.8775229009576,
         "lng": 0.0163056587274836
@@ -968,6 +1000,7 @@
       "agency": "Library",
       "category": "Tech Access",
       "address": "Grove Rd, Eastbourne BN21 4TL",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.768681,
         "lng": 0.279543
@@ -1015,6 +1048,7 @@
       "agency": "Matthew 25 Mission",
       "category": "Advice",
       "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7744782,
         "lng": 0.2963465
@@ -1034,6 +1068,7 @@
       "agency": "Matthew 25 Mission",
       "category": "Haircut",
       "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7743196,
         "lng": 0.2964377
@@ -1056,6 +1091,7 @@
       "agency": "Matthew 25 Mission",
       "category": "Meals",
       "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7744799,
         "lng": 0.2965845
@@ -1120,6 +1156,7 @@
       "agency": "Matthew 25 Mission",
       "category": "Tech Access",
       "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7743264,
         "lng": 0.2967415
@@ -1142,6 +1179,7 @@
       "agency": "Probation Office",
       "category": "Legal",
       "address": "35 Old Orchard Road,  BN21 1DD",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.76749227,
         "lng": 0.2773992975
@@ -1183,6 +1221,7 @@
       "agency": "Shinewater Community Fridge",
       "category": "Clothing",
       "address": "Shinewater Family Hub, Milfoil Drive, Eastbourne, BN23 8ED",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.8094666,
         "lng": 0.2940895
@@ -1220,6 +1259,7 @@
       "agency": "Shinewater Community Fridge",
       "category": "Food",
       "address": "Shinewater Family Hub, Milfoil Drive, Eastbourne, BN23 8ED",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.8093208,
         "lng": 0.2943675
@@ -1257,6 +1297,7 @@
       "agency": "St Saviour's Eastbourne",
       "category": "Cafe",
       "address": "South St, Eastbourne BN21 4UT",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7662416230193,
         "lng": 0.283116750866538
@@ -1278,6 +1319,7 @@
       "agency": "St Saviour's Eastbourne",
       "category": "Refreshments",
       "address": "South St, Eastbourne BN21 4UT",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7662823380187,
         "lng": 0.283384971754655
@@ -1301,6 +1343,7 @@
       "agency": "Sussex Police",
       "category": "Legal",
       "address": "1 Grove Rd, Eastbourne BN21 4TL",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7683568,
         "lng": 0.2794462
@@ -1347,6 +1390,7 @@
       "agency": "Tech Resort",
       "category": "Tech Access",
       "address": "23a Cavendish Place, BN21 3EJ",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.768321,
         "lng": 0.2920578
@@ -1373,6 +1417,7 @@
       "agency": "The Salvation Army",
       "category": "Laundry",
       "address": "141, Langney Road Eastbourne, BN22 8AG",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7713779,
         "lng": 0.2924723
@@ -1395,6 +1440,7 @@
       "agency": "The Salvation Army",
       "category": "Meals",
       "address": "141, Langney Road Eastbourne, BN22 8AG",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7712871,
         "lng": 0.2929358
@@ -1421,6 +1467,7 @@
       "agency": "The Salvation Army",
       "category": "Meals",
       "address": "141, Langney Road Eastbourne, BN22 8AG",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7712133,
         "lng": 0.2925984
@@ -1443,6 +1490,7 @@
       "agency": "The Salvation Army",
       "category": "Showers",
       "address": "141, Langney Road Eastbourne, BN22 8AG",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7713465,
         "lng": 0.2927174
@@ -1465,6 +1513,7 @@
       "agency": "The Salvation Army",
       "category": "Signposting",
       "address": "141, Langney Road Eastbourne, BN22 8AG",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7714729,
         "lng": 0.2928218
@@ -1487,6 +1536,7 @@
       "agency": "VMC Beacon Practice",
       "category": "Healthcare",
       "address": "The Beacon Centre, BN21 3NW",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.76944979,
         "lng": 0.284930011
@@ -1529,6 +1579,7 @@
       "agency": "Warming Up the Homeless",
       "category": "Meals",
       "address": "Terminus Road, Terminus Rd, Eastbourne BN21 3NJ",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.76913,
         "lng": 0.28162
@@ -1565,6 +1616,7 @@
       "agency": "Warming Up the Homeless",
       "category": "Meals",
       "address": "Opposite The Grand Hotel, King Edward's Parade, Eastbourne BN21 4EQ",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.76034,
         "lng": 0.284133
@@ -1601,6 +1653,7 @@
       "agency": "Warming Up the Homeless",
       "category": "Meals",
       "address": "All Souls Church Hall, Wellesley Rd, BN21 3RJ",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.7705183,
         "lng": 0.2882507
@@ -1622,6 +1675,7 @@
       "agency": "Willingdon Trees Community Centre",
       "category": "Food",
       "address": "101 Holly Place, Hampden Park, Eastbourne, BN22 0UT",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.8054421,
         "lng": 0.2723927821
@@ -1654,6 +1708,7 @@
       "agency": "YMCA Downslink Group",
       "category": "Accommodation",
       "address": "40 St Leonards Road, Eastbourne, BN21 3LZ",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.77227694,
         "lng": 0.2834756686
@@ -1706,6 +1761,7 @@
       "agency": "YMCA Downslink Group",
       "category": "Accommodation",
       "address": "Various locations",
+      "area": "",
       "coordinates": {
         "lat": 50.77211644,
         "lng": 0.2831687268
@@ -1748,6 +1804,7 @@
       "agency": "YMCA Downslink Group",
       "category": "Accommodation",
       "address": "1 Market Square, Hailsham",
+      "area": "eastbourne",
       "coordinates": {
         "lat": 50.86246282,
         "lng": 0.2608632551
