@@ -1,6 +1,6 @@
 {
-  "version": "202611271048",
-  "generated": "2026-11-27T10:48:25.343622Z",
+  "version": "202611271100",
+  "generated": "2026-11-27T11:00:12.665928Z",
   "services": [
     {
       "id": "bht_sussex_bht_eastbourne_advice_2",
@@ -787,7 +787,7 @@
     },
     {
       "id": "housing_options_and_wellbeing_service_housing_options_and_we",
-      "name": "Housing Options and Wellbeing Service",
+      "name": "Housing Options and Wellbeing Service Eastbourne",
       "agency": "Housing Options and Wellbeing Service",
       "category": "Accommodation",
       "address": "1 Grove Road, Eastbourne, BN21 4TW",
@@ -830,7 +830,7 @@
     },
     {
       "id": "housing_options_and_wellbeing_service_housing_options_and_we",
-      "name": "Housing Options and Wellbeing Service",
+      "name": "Housing Options and Wellbeing Service Lewes",
       "agency": "Housing Options and Wellbeing Service",
       "category": "Accommodation",
       "address": "6 High Street, Lewes, BN7 2AD",
