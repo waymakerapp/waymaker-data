@@ -1,6 +1,6 @@
 {
-  "version": "202611271100",
-  "generated": "2026-11-27T11:00:12.665928Z",
+  "version": "202611271139",
+  "generated": "2026-11-27T11:39:52.263354Z",
   "services": [
     {
       "id": "bht_sussex_bht_eastbourne_advice_2",
@@ -235,7 +235,7 @@
       "notes": "Employment and Benefit support"
     },
     {
-      "id": "east_sussex_county_council_connect_to_work_escc_homeless_pre",
+      "id": "east_sussex_county_council_connect_to_work_escc_homeless_p_7",
       "name": "ESCC Homeless Prevention Employment Specialists",
       "agency": "East Sussex County Council - Connect to Work",
       "category": "Advice",
@@ -278,7 +278,7 @@
       "notes": "Job support in East Sussex for homeless or at risk. Help to find & keep paid work."
     },
     {
-      "id": "eastbourne_borough_council_housing_needs_team_ebc_homelessne",
+      "id": "eastbourne_borough_council_housing_needs_team_ebc_homeless_8",
       "name": "EBC Homelessness services Hub",
       "agency": "Eastbourne Borough Council Housing Needs Team",
       "category": "Accommodation",
@@ -339,8 +339,8 @@
       ]
     },
     {
-      "id": "feedbourners_feebourners_10",
-      "name": "Feebourners",
+      "id": "feedbourners_feedbourners_10",
+      "name": "Feedbourners",
       "agency": "Feedbourners",
       "category": "Food",
       "address": "69 Terminus Road, Eastbourne, BN21 3NJ",
@@ -390,7 +390,7 @@
       "name": "Foodbank - Langney Community Centre",
       "agency": "Foodbank",
       "category": "Advice",
-      "address": "Langney community centre Etchinham Rd BN23 7DX",
+      "address": "Langney community centre Etchingham Rd BN23 7DX",
       "area": "eastbourne",
       "coordinates": {
         "lat": 50.797059,
@@ -552,7 +552,7 @@
       "name": "Foodbank - Langney Community Centre",
       "agency": "Foodbank",
       "category": "Food",
-      "address": "Langney community centre Etchinham Rd BN23 7DX",
+      "address": "Langney community centre Etchingham Rd BN23 7DX",
       "area": "eastbourne",
       "coordinates": {
         "lat": 50.7971471,
@@ -692,7 +692,7 @@
       "name": "Free Breakfast & Signposting Support",
       "agency": "Havens Community Hub",
       "category": "Meals",
-      "address": "Hillcrest Community Center, Bay Vue Road, Newhaven, BN9 9LH",
+      "address": "Hillcrest Community Centre, Bay Vue Road, Newhaven, BN9 9LH",
       "area": "lewes",
       "coordinates": {
         "lat": 50.7911539890394,
@@ -786,7 +786,7 @@
       "notes": "Surplus food such as pastries, bread and fruit and vegetables are placed outside to be taken 7 days a week from 9 am until supplies run out"
     },
     {
-      "id": "housing_options_and_wellbeing_service_housing_options_and_we",
+      "id": "housing_options_and_wellbeing_service_housing_options_and_27",
       "name": "Housing Options and Wellbeing Service Eastbourne",
       "agency": "Housing Options and Wellbeing Service",
       "category": "Accommodation",
@@ -826,10 +826,11 @@
       ],
       "phone": "01323 410000",
       "email": "Housing.Solutions@lewes-eastbourne.gov.uk",
-      "website": "https://www.lewes-eastbourne.gov.uk/article/1260/Homeless-What-help-is-available"
+      "website": "https://www.lewes-eastbourne.gov.uk/article/1260/Homeless-What-help-is-available",
+      "notes": "SWEP Centre Eastbourne"
     },
     {
-      "id": "housing_options_and_wellbeing_service_housing_options_and_we",
+      "id": "housing_options_and_wellbeing_service_housing_options_and_28",
       "name": "Housing Options and Wellbeing Service Lewes",
       "agency": "Housing Options and Wellbeing Service",
       "category": "Accommodation",
@@ -869,7 +870,8 @@
       ],
       "phone": "01273 471600",
       "email": "Housing.Solutions@lewes-eastbourne.gov.uk",
-      "website": "https://www.lewes-eastbourne.gov.uk/article/1260/Homeless-What-help-is-available"
+      "website": "https://www.lewes-eastbourne.gov.uk/article/1260/Homeless-What-help-is-available",
+      "notes": "SWEP Centre Lewes"
     },
     {
       "id": "kingdom_way_trust_weekend_drop_in_kingdom_way_trust_29",
@@ -904,7 +906,7 @@
       "name": "Café Langney Community Centre",
       "agency": "Langney Community Centre",
       "category": "Cafe",
-      "address": "Langney community centre Etchinham Rd BN23 7DX",
+      "address": "Langney community centre Etchingham Rd BN23 7DX",
       "area": "eastbourne",
       "coordinates": {
         "lat": 50.7972721,
@@ -926,11 +928,11 @@
       "phone": "01323 763762"
     },
     {
-      "id": "langney_community_centre_clothing_langney_community_centre_3",
+      "id": "langney_community_centre_clothing_langney_community_centr_31",
       "name": "Clothing - Langney Community Centre",
       "agency": "Langney Community Centre",
       "category": "Clothing",
-      "address": "Langney community centre Etchinham Rd BN23 7DX",
+      "address": "Langney community centre Etchingham Rd BN23 7DX",
       "area": "eastbourne",
       "coordinates": {
         "lat": 50.7971941,
@@ -965,15 +967,15 @@
         }
       ],
       "phone": "07851623608",
-      "email": "langenycommunitycentre@gmail.com",
-      "notes": "clothing avaible from donations in lobby"
+      "email": "langneycommunitycentre@gmail.com",
+      "notes": "clothing available from donations in lobby"
     },
     {
       "id": "langney_community_centre_langney_community_fridge_32",
       "name": "Langney Community Fridge",
       "agency": "Langney Community Centre",
       "category": "Food",
-      "address": "Langney community centre Etchinham Rd BN23 7DX",
+      "address": "Langney community centre Etchingham Rd BN23 7DX",
       "area": "eastbourne",
       "coordinates": {
         "lat": 50.7971466,
@@ -996,11 +998,11 @@
       "notes": "Selection of low cost food. Fresh fruit and veg."
     },
     {
-      "id": "langney_community_centre_tech_resort_langney_community_centr",
+      "id": "langney_community_centre_tech_resort_langney_community_ce_33",
       "name": "Tech Resort - Langney Community Centre",
       "agency": "Langney Community Centre",
       "category": "Tech Access",
-      "address": "Langney community centre Etchinham Rd BN23 7DX",
+      "address": "Langney community centre Etchingham Rd BN23 7DX",
       "area": "eastbourne",
       "coordinates": {
         "lat": 50.7973314,
@@ -1020,7 +1022,7 @@
       "notes": "Open 2nd Tuesday of each month"
     },
     {
-      "id": "lewes_district_churches_homelink_homelink_housing_and_homele",
+      "id": "lewes_district_churches_homelink_homelink_housing_and_hom_34",
       "name": "Homelink Housing and homelessness assistance",
       "agency": "Lewes District Churches HOMELINK",
       "category": "Advice",
@@ -1057,7 +1059,7 @@
       "notes": "Call 01273 921272. Housing advice, deposit loans & essential grants (Lewes District)."
     },
     {
-      "id": "lewes_open_door_lewes_open_door_homelessness_and_housing_adv",
+      "id": "lewes_open_door_lewes_open_door_homelessness_and_housing_35",
       "name": "Lewes Open Door Homelessness and Housing advice",
       "agency": "Lewes Open Door",
       "category": "Signposting",
@@ -1125,7 +1127,7 @@
         }
       ],
       "phone": "0345 608 0196",
-      "email": "0345 608 0196",
+      "website": "https://www.eastsussex.gov.uk/libraries/local/locations/eastbourne",
       "notes": "Free access to computers and the internet, Free wifi"
     },
     {
@@ -1172,7 +1174,7 @@
       "notes": "Open last Friday of each month"
     },
     {
-      "id": "matthew_25_mission_m25_healthy_breakfast_and_healthy_lunch_3",
+      "id": "matthew_25_mission_m25_healthy_breakfast_and_healthy_lunc_39",
       "name": "M25 Healthy Breakfast and Healthy Lunch",
       "agency": "Matthew 25 Mission",
       "category": "Meals",
@@ -1298,7 +1300,7 @@
           "close": "17:00"
         }
       ],
-      "phone": "01482 736 717",
+      "phone": "01482 736717",
       "email": "KSSPSEastbourne@justice.gov.uk"
     },
     {
@@ -1396,7 +1398,7 @@
           "close": "16:00"
         }
       ],
-      "email": "https://www.stsaviourseastbourne.org.uk/community-wellbeing-café",
+      "website": "https://www.stsaviourseastbourne.org.uk/community-wellbeing-café",
       "notes": "A safe inclusive space for people with mental health challenges"
     },
     {
@@ -1420,7 +1422,7 @@
       "openingWeeks": [
         "week2"
       ],
-      "email": "https://www.stsaviourseastbourne.org.uk/community-wellbeing-café",
+      "website": "https://www.stsaviourseastbourne.org.uk/community-wellbeing-café",
       "notes": "Open 2nd Saturday of each month. An opportunity to meet and chat with others over a cup of tea and coffee"
     },
     {
@@ -1468,7 +1470,7 @@
         }
       ],
       "phone": "01273 470171",
-      "email": "01273 470171"
+      "website": "https://www.sussex.police.uk/area/your-area/sussex/eastbourne/"
     },
     {
       "id": "tech_resort_tech_resort_47",
@@ -1756,7 +1758,7 @@
       "website": "https://wuth.org/"
     },
     {
-      "id": "willingdon_trees_community_centre_community_fridge_pantry_wi",
+      "id": "willingdon_trees_community_centre_community_fridge_pantry_57",
       "name": "Community Fridge & Pantry - Willingdon Trees",
       "agency": "Willingdon Trees Community Centre",
       "category": "Food",
@@ -1842,7 +1844,7 @@
       "notes": "Supported housing for single homeless young people aged 16–25."
     },
     {
-      "id": "ymca_downslink_group_ymca_transitional_accommodation_eastbou",
+      "id": "ymca_downslink_group_ymca_transitional_accommodation_east_59",
       "name": "YMCA Transitional accommodation - Eastbourne",
       "agency": "YMCA Downslink Group",
       "category": "Accommodation",
@@ -1885,7 +1887,7 @@
       "notes": "Supported housing for single homeless young people aged 16–25."
     },
     {
-      "id": "ymca_downslink_group_ymca_transitional_accommodation_hailsha",
+      "id": "ymca_downslink_group_ymca_transitional_accommodation_hail_60",
       "name": "YMCA Transitional accommodation - Hailsham",
       "agency": "YMCA Downslink Group",
       "category": "Accommodation",
