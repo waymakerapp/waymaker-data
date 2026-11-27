@@ -1,6 +1,6 @@
 {
-  "version": "202610131342",
-  "generated": "2026-10-13T13:42:05.519666Z",
+  "version": "202611271048",
+  "generated": "2026-11-27T10:48:25.343622Z",
   "services": [
     {
       "id": "bht_sussex_bht_eastbourne_advice_2",
@@ -786,7 +786,93 @@
       "notes": "Surplus food such as pastries, bread and fruit and vegetables are placed outside to be taken 7 days a week from 9 am until supplies run out"
     },
     {
-      "id": "kingdom_way_trust_weekend_drop_in_kingdom_way_trust_27",
+      "id": "housing_options_and_wellbeing_service_housing_options_and_we",
+      "name": "Housing Options and Wellbeing Service",
+      "agency": "Housing Options and Wellbeing Service",
+      "category": "Accommodation",
+      "address": "1 Grove Road, Eastbourne, BN21 4TW",
+      "area": "eastbourne",
+      "coordinates": {
+        "lat": 50.7686120014919,
+        "lng": 0.279187457036605
+      },
+      "openingType": "regular",
+      "hours": [
+        {
+          "day": "Mon",
+          "open": "10:00",
+          "close": "14:00"
+        },
+        {
+          "day": "Tue",
+          "open": "10:00",
+          "close": "14:00"
+        },
+        {
+          "day": "Wed",
+          "open": "10:00",
+          "close": "14:00"
+        },
+        {
+          "day": "Thu",
+          "open": "10:00",
+          "close": "14:00"
+        },
+        {
+          "day": "Fri",
+          "open": "10:00",
+          "close": "14:00"
+        }
+      ],
+      "phone": "01323 410000",
+      "email": "Housing.Solutions@lewes-eastbourne.gov.uk",
+      "website": "https://www.lewes-eastbourne.gov.uk/article/1260/Homeless-What-help-is-available"
+    },
+    {
+      "id": "housing_options_and_wellbeing_service_housing_options_and_we",
+      "name": "Housing Options and Wellbeing Service",
+      "agency": "Housing Options and Wellbeing Service",
+      "category": "Accommodation",
+      "address": "6 High Street, Lewes, BN7 2AD",
+      "area": "lewes",
+      "coordinates": {
+        "lat": 50.874044609121,
+        "lng": 0.0148485230672296
+      },
+      "openingType": "regular",
+      "hours": [
+        {
+          "day": "Mon",
+          "open": "09:00",
+          "close": "17:00"
+        },
+        {
+          "day": "Tue",
+          "open": "09:00",
+          "close": "17:00"
+        },
+        {
+          "day": "Wed",
+          "open": "09:00",
+          "close": "17:00"
+        },
+        {
+          "day": "Thu",
+          "open": "09:00",
+          "close": "17:00"
+        },
+        {
+          "day": "Fri",
+          "open": "09:00",
+          "close": "17:00"
+        }
+      ],
+      "phone": "01273 471600",
+      "email": "Housing.Solutions@lewes-eastbourne.gov.uk",
+      "website": "https://www.lewes-eastbourne.gov.uk/article/1260/Homeless-What-help-is-available"
+    },
+    {
+      "id": "kingdom_way_trust_weekend_drop_in_kingdom_way_trust_29",
       "name": "Weekend Drop-In  Kingdom Way Trust",
       "agency": "Kingdom Way Trust",
       "category": "Refreshments",
@@ -814,7 +900,7 @@
       "website": "https://www.kingdomwaytrust.org/the-way"
     },
     {
-      "id": "langney_community_centre_caf_langney_community_centre_28",
+      "id": "langney_community_centre_caf_langney_community_centre_30",
       "name": "Café Langney Community Centre",
       "agency": "Langney Community Centre",
       "category": "Cafe",
@@ -840,7 +926,7 @@
       "phone": "01323 763762"
     },
     {
-      "id": "langney_community_centre_clothing_langney_community_centre_2",
+      "id": "langney_community_centre_clothing_langney_community_centre_3",
       "name": "Clothing - Langney Community Centre",
       "agency": "Langney Community Centre",
       "category": "Clothing",
@@ -883,7 +969,7 @@
       "notes": "clothing avaible from donations in lobby"
     },
     {
-      "id": "langney_community_centre_langney_community_fridge_30",
+      "id": "langney_community_centre_langney_community_fridge_32",
       "name": "Langney Community Fridge",
       "agency": "Langney Community Centre",
       "category": "Food",
@@ -995,7 +1081,7 @@
       "notes": "Outreach services available as needed, also form filling, clothing, sleeping bags, etc; in emergency contact by phone or email."
     },
     {
-      "id": "library_library_services_34",
+      "id": "library_library_services_36",
       "name": "Library Services",
       "agency": "Library",
       "category": "Tech Access",
@@ -1043,7 +1129,7 @@
       "notes": "Free access to computers and the internet, Free wifi"
     },
     {
-      "id": "matthew_25_mission_citizens_advice_bureau_service_35",
+      "id": "matthew_25_mission_citizens_advice_bureau_service_37",
       "name": "Citizens Advice Bureau service",
       "agency": "Matthew 25 Mission",
       "category": "Advice",
@@ -1063,7 +1149,7 @@
       ]
     },
     {
-      "id": "matthew_25_mission_barber_36",
+      "id": "matthew_25_mission_barber_38",
       "name": "Barber",
       "agency": "Matthew 25 Mission",
       "category": "Haircut",
@@ -1151,7 +1237,7 @@
       ]
     },
     {
-      "id": "matthew_25_mission_tech_resort_38",
+      "id": "matthew_25_mission_tech_resort_40",
       "name": "Tech Resort",
       "agency": "Matthew 25 Mission",
       "category": "Tech Access",
@@ -1174,7 +1260,7 @@
       "notes": "Open 1st Monday of each month"
     },
     {
-      "id": "probation_office_probation_contact_centre_39",
+      "id": "probation_office_probation_contact_centre_41",
       "name": "Probation contact centre",
       "agency": "Probation Office",
       "category": "Legal",
@@ -1216,7 +1302,7 @@
       "email": "KSSPSEastbourne@justice.gov.uk"
     },
     {
-      "id": "shinewater_community_fridge_shinewater_community_clothing_40",
+      "id": "shinewater_community_fridge_shinewater_community_clothing_42",
       "name": "Shinewater Community Clothing",
       "agency": "Shinewater Community Fridge",
       "category": "Clothing",
@@ -1254,7 +1340,7 @@
       "notes": "Fruit & veg, pay-what-you-can. Some clothing, books & toiletries available."
     },
     {
-      "id": "shinewater_community_fridge_shinewater_community_fridge_41",
+      "id": "shinewater_community_fridge_shinewater_community_fridge_43",
       "name": "Shinewater Community Fridge",
       "agency": "Shinewater Community Fridge",
       "category": "Food",
@@ -1292,7 +1378,7 @@
       "notes": "Fruit & veg, pay-what-you-can. Some clothing, books & toiletries available."
     },
     {
-      "id": "st_saviour_s_eastbourne_community_wellbeing_caf_42",
+      "id": "st_saviour_s_eastbourne_community_wellbeing_caf_44",
       "name": "Community Wellbeing Café",
       "agency": "St Saviour's Eastbourne",
       "category": "Cafe",
@@ -1314,7 +1400,7 @@
       "notes": "A safe inclusive space for people with mental health challenges"
     },
     {
-      "id": "st_saviour_s_eastbourne_chat_stop_43",
+      "id": "st_saviour_s_eastbourne_chat_stop_45",
       "name": "Chat-Stop",
       "agency": "St Saviour's Eastbourne",
       "category": "Refreshments",
@@ -1338,7 +1424,7 @@
       "notes": "Open 2nd Saturday of each month. An opportunity to meet and chat with others over a cup of tea and coffee"
     },
     {
-      "id": "sussex_police_police_station_44",
+      "id": "sussex_police_police_station_46",
       "name": "Police station",
       "agency": "Sussex Police",
       "category": "Legal",
@@ -1385,7 +1471,7 @@
       "email": "01273 470171"
     },
     {
-      "id": "tech_resort_tech_resort_45",
+      "id": "tech_resort_tech_resort_47",
       "name": "Tech Resort",
       "agency": "Tech Resort",
       "category": "Tech Access",
@@ -1412,7 +1498,7 @@
       "notes": "Tackling digital exclusion and sharing digital skills"
     },
     {
-      "id": "the_salvation_army_laundry_salvation_army_46",
+      "id": "the_salvation_army_laundry_salvation_army_48",
       "name": "Laundry - Salvation Army",
       "agency": "The Salvation Army",
       "category": "Laundry",
@@ -1435,7 +1521,7 @@
       "notes": "Signposting to other agencies for help in finance and housing etc."
     },
     {
-      "id": "the_salvation_army_evening_meals_salvation_army_47",
+      "id": "the_salvation_army_evening_meals_salvation_army_49",
       "name": "Evening meals - Salvation Army",
       "agency": "The Salvation Army",
       "category": "Meals",
@@ -1462,7 +1548,7 @@
       "email": "eastbourne@salvationarmy.org.uk"
     },
     {
-      "id": "the_salvation_army_healthy_breakfast_salvation_army_48",
+      "id": "the_salvation_army_healthy_breakfast_salvation_army_50",
       "name": "Healthy Breakfast - Salvation Army",
       "agency": "The Salvation Army",
       "category": "Meals",
@@ -1485,7 +1571,7 @@
       "notes": "Signposting to other agencies for help in finance and housing etc."
     },
     {
-      "id": "the_salvation_army_showers_salvation_army_49",
+      "id": "the_salvation_army_showers_salvation_army_51",
       "name": "Showers - Salvation Army",
       "agency": "The Salvation Army",
       "category": "Showers",
@@ -1508,7 +1594,7 @@
       "notes": "Signposting to other agencies for help in finance and housing etc."
     },
     {
-      "id": "the_salvation_army_signposting_salvation_army_50",
+      "id": "the_salvation_army_signposting_salvation_army_52",
       "name": "Signposting - Salvation Army",
       "agency": "The Salvation Army",
       "category": "Signposting",
@@ -1531,7 +1617,7 @@
       "notes": "Signposting to other agencies for help in finance and housing etc."
     },
     {
-      "id": "vmc_beacon_practice_vmc_the_beacon_practice_51",
+      "id": "vmc_beacon_practice_vmc_the_beacon_practice_53",
       "name": "VMC The Beacon Practice",
       "agency": "VMC Beacon Practice",
       "category": "Healthcare",
@@ -1574,7 +1660,7 @@
       "website": "https://www.victoriamedicalcentre.co.uk"
     },
     {
-      "id": "warming_up_the_homeless_wuth_takeaway_hot_food_and_snacks_52",
+      "id": "warming_up_the_homeless_wuth_takeaway_hot_food_and_snacks_54",
       "name": "WUTH Takeaway Hot Food and Snacks",
       "agency": "Warming Up the Homeless",
       "category": "Meals",
@@ -1611,7 +1697,7 @@
       "website": "https://wuth.org/"
     },
     {
-      "id": "warming_up_the_homeless_wuth_takeaway_hot_food_and_snacks_53",
+      "id": "warming_up_the_homeless_wuth_takeaway_hot_food_and_snacks_55",
       "name": "WUTH Takeaway Hot Food and Snacks",
       "agency": "Warming Up the Homeless",
       "category": "Meals",
@@ -1648,7 +1734,7 @@
       "website": "https://wuth.org/"
     },
     {
-      "id": "warming_up_the_homeless_wuth_evening_meal_54",
+      "id": "warming_up_the_homeless_wuth_evening_meal_56",
       "name": "WUTH Evening meal",
       "agency": "Warming Up the Homeless",
       "category": "Meals",
@@ -1703,7 +1789,7 @@
       "notes": "Community fridge: 10 items £2. £1 Wed breakfast. Over-50s group Fridays."
     },
     {
-      "id": "ymca_downslink_group_ymca_eastbourne_foyer_56",
+      "id": "ymca_downslink_group_ymca_eastbourne_foyer_58",
       "name": "YMCA Eastbourne Foyer",
       "agency": "YMCA Downslink Group",
       "category": "Accommodation",
