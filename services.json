@@ -1,9 +1,9 @@
 {
-  "version": "202611271139",
-  "generated": "2026-11-27T11:39:52.263354Z",
+  "version": "202612031424",
+  "generated": "2026-12-03T14:24:55Z",
   "services": [
     {
-      "id": "bht_sussex_bht_eastbourne_advice_2",
+      "id": "BHT-ADVICE",
       "name": "BHT Eastbourne Advice",
       "agency": "BHT Sussex",
       "category": "Advice",
@@ -51,13 +51,14 @@
           "close": "17:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 642615",
       "email": "eastbourneadvice@bht.org.uk",
       "website": "https://www.bht.org.uk/services/legal-advice/eastbourne-advice-centre/",
       "notes": "Housing advice for homeless or at risk. Help with applications, rights & appeals."
     },
     {
-      "id": "cgl_recovery_caf_3",
+      "id": "CGL-CAFE",
       "name": "Recovery Café",
       "agency": "CGL",
       "category": "Substance Misuse",
@@ -105,11 +106,12 @@
           "close": "16:00"
         }
       ],
+      "town": "eastbourne",
       "website": "https://www.changegrowlive.org/star-drug-alcohol-service-east-sussex/cafe",
       "notes": "Wednesday Women only sessions. Help for addictions and substance misuse"
     },
     {
-      "id": "cgl_cgl_drug_support_team_4",
+      "id": "CGL-DRUGS",
       "name": "CGL Drug support Team",
       "agency": "CGL",
       "category": "Substance Misuse",
@@ -142,13 +144,14 @@
           "close": "19:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "0300 303 8160",
       "email": "EastSussex.Firststep@cgl.org.uk",
       "website": "https://www.changegrowlive.org/service/east-sussex-star",
       "notes": "Closed for lunch 1-1.30pm. Help for addictions and substance misuse"
     },
     {
-      "id": "citizens_advice_citizens_advice_bureau_service_5",
+      "id": "CAB-HIGHLIGHT",
       "name": "Citizens Advice Bureau service",
       "agency": "Citizens Advice",
       "category": "Advice",
@@ -181,13 +184,14 @@
           "close": "15:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "0800 1448848",
       "email": "manager@eastbournecab.cabnet.org.uk",
       "website": "https://www.eastbournecab.co.uk/",
       "notes": "Phone service Monday to Friday 10am-4pm (Tuesday 10am-1pm)."
     },
     {
-      "id": "dwp_jobcentre_plus_6",
+      "id": "DWP-JOBCENTRE",
       "name": "Jobcentre Plus",
       "agency": "DWP",
       "category": "Employment",
@@ -230,12 +234,13 @@
           "close": "17:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "0800 169 0190 / 01323 417954",
       "website": "https://www.gov.uk/contact-jobcentre-plus",
       "notes": "Employment and Benefit support"
     },
     {
-      "id": "east_sussex_county_council_connect_to_work_escc_homeless_p_7",
+      "id": "ESCC-WORK",
       "name": "ESCC Homeless Prevention Employment Specialists",
       "agency": "East Sussex County Council - Connect to Work",
       "category": "Advice",
@@ -278,7 +283,7 @@
       "notes": "Job support in East Sussex for homeless or at risk. Help to find & keep paid work."
     },
     {
-      "id": "eastbourne_borough_council_housing_needs_team_ebc_homeless_8",
+      "id": "EBC-HUB",
       "name": "EBC Homelessness services Hub",
       "agency": "Eastbourne Borough Council Housing Needs Team",
       "category": "Accommodation",
@@ -316,10 +321,11 @@
           "close": "14:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 410000"
     },
     {
-      "id": "food4thought_food4thought_9",
+      "id": "F4T-FOOD",
       "name": "Food4Thought",
       "agency": "Food4Thought",
       "category": "Food",
@@ -336,10 +342,11 @@
           "open": "19:00",
           "close": "20:00"
         }
-      ]
+      ],
+      "town": "eastbourne"
     },
     {
-      "id": "feedbourners_feedbourners_10",
+      "id": "FEEDB-TERMINUS",
       "name": "Feedbourners",
       "agency": "Feedbourners",
       "category": "Food",
@@ -357,12 +364,13 @@
           "close": "20:30"
         }
       ],
+      "town": "eastbourne",
       "email": "feedbourners@gmail.com",
       "website": "https://www.facebook.com/p/Feedbourners-100068130840696/",
       "notes": "Home cooked hot meal, snacks, cold drinks and toiletries"
     },
     {
-      "id": "foodbank_foodbank_st_richard_s_11",
+      "id": "FBK-STRICHARDS-ADVICE",
       "name": "Foodbank - St Richard's",
       "agency": "Foodbank",
       "category": "Advice",
@@ -380,13 +388,14 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 409925",
       "email": "admin@eastbourne.foodbank.org.uk",
       "website": "https://eastbourne.foodbank.org.uk",
       "notes": "No food is available"
     },
     {
-      "id": "foodbank_foodbank_langney_community_centre_12",
+      "id": "FBK-LANGNEY-ADVICE",
       "name": "Foodbank - Langney Community Centre",
       "agency": "Foodbank",
       "category": "Advice",
@@ -404,13 +413,14 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 409925",
       "email": "admin@eastbourne.foodbank.org.uk",
       "website": "https://eastbourne.foodbank.org.uk",
       "notes": "You must have a food voucher"
     },
     {
-      "id": "foodbank_foodbank_st_elisabeth_s_13",
+      "id": "FBK-STELISABETHS-ADVICE",
       "name": "Foodbank - St Elisabeth's",
       "agency": "Foodbank",
       "category": "Advice",
@@ -428,12 +438,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 409925",
       "email": "admin@eastbourne.foodbank.org.uk",
       "website": "https://eastbourne.foodbank.org.uk"
     },
     {
-      "id": "foodbank_foodbank_all_souls_14",
+      "id": "FBK-ALLSOULS-ADVICE",
       "name": "Foodbank - All Souls",
       "agency": "Foodbank",
       "category": "Advice",
@@ -451,12 +462,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 409925",
       "email": "admin@eastbourne.foodbank.org.uk",
       "website": "https://eastbourne.foodbank.org.uk"
     },
     {
-      "id": "foodbank_foodbank_gateway_christian_centre_15",
+      "id": "FBK-GATEWAY-ADVICE",
       "name": "Foodbank - Gateway Christian Centre",
       "agency": "Foodbank",
       "category": "Advice",
@@ -474,12 +486,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 409925",
       "email": "admin@eastbourne.foodbank.org.uk",
       "website": "https://eastbourne.foodbank.org.uk"
     },
     {
-      "id": "foodbank_foodbank_st_elisabeth_s_16",
+      "id": "FBK-STELISABETHS-CAFE",
       "name": "Foodbank - St Elisabeth's",
       "agency": "Foodbank",
       "category": "Cafe",
@@ -497,12 +510,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 409925",
       "email": "admin@eastbourne.foodbank.org.uk",
       "website": "https://eastbourne.foodbank.org.uk"
     },
     {
-      "id": "foodbank_foodbank_all_souls_17",
+      "id": "FBK-ALLSOULS-CAFE",
       "name": "Foodbank - All Souls",
       "agency": "Foodbank",
       "category": "Cafe",
@@ -520,12 +534,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 409925",
       "email": "admin@eastbourne.foodbank.org.uk",
       "website": "https://eastbourne.foodbank.org.uk"
     },
     {
-      "id": "foodbank_foodbank_gateway_christian_centre_18",
+      "id": "FBK-GATEWAY-CAFE",
       "name": "Foodbank - Gateway Christian Centre",
       "agency": "Foodbank",
       "category": "Cafe",
@@ -543,12 +558,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 409925",
       "email": "admin@eastbourne.foodbank.org.uk",
       "website": "https://eastbourne.foodbank.org.uk"
     },
     {
-      "id": "foodbank_foodbank_langney_community_centre_19",
+      "id": "FBK-LANGNEY-FOOD",
       "name": "Foodbank - Langney Community Centre",
       "agency": "Foodbank",
       "category": "Food",
@@ -566,13 +582,14 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 409925",
       "email": "admin@eastbourne.foodbank.org.uk",
       "website": "https://eastbourne.foodbank.org.uk",
       "notes": "You must have a food voucher"
     },
     {
-      "id": "foodbank_foodbank_st_elisabeth_s_20",
+      "id": "FBK-STELISABETHS-FOOD",
       "name": "Foodbank - St Elisabeth's",
       "agency": "Foodbank",
       "category": "Food",
@@ -590,12 +607,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 409925",
       "email": "admin@eastbourne.foodbank.org.uk",
       "website": "https://eastbourne.foodbank.org.uk"
     },
     {
-      "id": "foodbank_foodbank_all_souls_21",
+      "id": "FBK-ALLSOULS-FOOD",
       "name": "Foodbank - All Souls",
       "agency": "Foodbank",
       "category": "Food",
@@ -613,12 +631,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 409925",
       "email": "admin@eastbourne.foodbank.org.uk",
       "website": "https://eastbourne.foodbank.org.uk"
     },
     {
-      "id": "foodbank_foodbank_gateway_christian_centre_22",
+      "id": "FBK-GATEWAY-FOOD",
       "name": "Foodbank - Gateway Christian Centre",
       "agency": "Foodbank",
       "category": "Food",
@@ -636,12 +655,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 409925",
       "email": "admin@eastbourne.foodbank.org.uk",
       "website": "https://eastbourne.foodbank.org.uk"
     },
     {
-      "id": "foodbank_foodbank_st_saviour_s_23",
+      "id": "FBK-STSAVIOURS-FOOD",
       "name": "Foodbank - St Saviour's",
       "agency": "Foodbank",
       "category": "Food",
@@ -659,12 +679,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 409925",
       "email": "admin@eastbourne.foodbank.org.uk",
       "website": "https://eastbourne.foodbank.org.uk"
     },
     {
-      "id": "foodbank_foodbank_st_richard_s_24",
+      "id": "FBK-STRICHARDS-VOUCHER",
       "name": "Foodbank - St Richard's",
       "agency": "Foodbank",
       "category": "Food Voucher",
@@ -682,13 +703,14 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 409925",
       "email": "admin@eastbourne.foodbank.org.uk",
       "website": "https://eastbourne.foodbank.org.uk",
       "notes": "No food is available"
     },
     {
-      "id": "havens_community_hub_free_breakfast_signposting_support_25",
+      "id": "HAVENS-BREAKFAST",
       "name": "Free Breakfast & Signposting Support",
       "agency": "Havens Community Hub",
       "category": "Meals",
@@ -726,13 +748,14 @@
           "close": "10:15"
         }
       ],
+      "town": "newhaven",
       "phone": "07765 351295",
       "email": "havenshomelesssupport@gmail.com",
       "website": "https://havenscommunityhub.co.uk",
       "notes": "Weekday free breakfast session with support from caseworkers (signposting and advocacy)"
     },
     {
-      "id": "havens_community_hub_the_pantry_havens_community_hub_26",
+      "id": "HAVENS-PANTRY",
       "name": "The Pantry @ Havens Community Hub",
       "agency": "Havens Community Hub",
       "category": "Food",
@@ -780,13 +803,14 @@
           "close": "17:00"
         }
       ],
+      "town": "newhaven",
       "phone": "01273 918226",
       "email": "havensfoodcoop@gmail.com",
       "website": "https://havenscommunityhub.co.uk",
       "notes": "Surplus food such as pastries, bread and fruit and vegetables are placed outside to be taken 7 days a week from 9 am until supplies run out"
     },
     {
-      "id": "housing_options_and_wellbeing_service_housing_options_and_27",
+      "id": "HOWS-EASTBOURNE",
       "name": "Housing Options and Wellbeing Service Eastbourne",
       "agency": "Housing Options and Wellbeing Service",
       "category": "Accommodation",
@@ -824,13 +848,14 @@
           "close": "14:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 410000",
       "email": "Housing.Solutions@lewes-eastbourne.gov.uk",
       "website": "https://www.lewes-eastbourne.gov.uk/article/1260/Homeless-What-help-is-available",
       "notes": "SWEP Centre Eastbourne"
     },
     {
-      "id": "housing_options_and_wellbeing_service_housing_options_and_28",
+      "id": "HOWS-LEWES",
       "name": "Housing Options and Wellbeing Service Lewes",
       "agency": "Housing Options and Wellbeing Service",
       "category": "Accommodation",
@@ -868,13 +893,14 @@
           "close": "17:00"
         }
       ],
+      "town": "lewes",
       "phone": "01273 471600",
       "email": "Housing.Solutions@lewes-eastbourne.gov.uk",
       "website": "https://www.lewes-eastbourne.gov.uk/article/1260/Homeless-What-help-is-available",
       "notes": "SWEP Centre Lewes"
     },
     {
-      "id": "kingdom_way_trust_weekend_drop_in_kingdom_way_trust_29",
+      "id": "KWT-DROPIN",
       "name": "Weekend Drop-In  Kingdom Way Trust",
       "agency": "Kingdom Way Trust",
       "category": "Refreshments",
@@ -897,12 +923,13 @@
           "close": "13:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "07522 552117",
       "email": "theway@kingdomwaytrust.org",
       "website": "https://www.kingdomwaytrust.org/the-way"
     },
     {
-      "id": "langney_community_centre_caf_langney_community_centre_30",
+      "id": "LANGNEY-CAFE",
       "name": "Café Langney Community Centre",
       "agency": "Langney Community Centre",
       "category": "Cafe",
@@ -925,10 +952,11 @@
           "close": "14:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 763762"
     },
     {
-      "id": "langney_community_centre_clothing_langney_community_centr_31",
+      "id": "LANGNEY-CLOTHING",
       "name": "Clothing - Langney Community Centre",
       "agency": "Langney Community Centre",
       "category": "Clothing",
@@ -966,12 +994,13 @@
           "close": "13:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "07851623608",
       "email": "langneycommunitycentre@gmail.com",
       "notes": "clothing available from donations in lobby"
     },
     {
-      "id": "langney_community_centre_langney_community_fridge_32",
+      "id": "LANGNEY-FRIDGE",
       "name": "Langney Community Fridge",
       "agency": "Langney Community Centre",
       "category": "Food",
@@ -994,11 +1023,12 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 763762",
       "notes": "Selection of low cost food. Fresh fruit and veg."
     },
     {
-      "id": "langney_community_centre_tech_resort_langney_community_ce_33",
+      "id": "LANGNEY-TECH",
       "name": "Tech Resort - Langney Community Centre",
       "agency": "Langney Community Centre",
       "category": "Tech Access",
@@ -1015,6 +1045,7 @@
           "note": "13:00-15:00"
         }
       ],
+      "town": "eastbourne",
       "openingWeeks": [
         "week2"
       ],
@@ -1022,7 +1053,7 @@
       "notes": "Open 2nd Tuesday of each month"
     },
     {
-      "id": "lewes_district_churches_homelink_homelink_housing_and_hom_34",
+      "id": "HOMELINK-LEWES",
       "name": "Homelink Housing and homelessness assistance",
       "agency": "Lewes District Churches HOMELINK",
       "category": "Advice",
@@ -1055,11 +1086,12 @@
           "close": "16:00"
         }
       ],
+      "town": "lewes",
       "phone": "01273 921272",
       "notes": "Call 01273 921272. Housing advice, deposit loans & essential grants (Lewes District)."
     },
     {
-      "id": "lewes_open_door_lewes_open_door_homelessness_and_housing_35",
+      "id": "LOD-LEWES",
       "name": "Lewes Open Door Homelessness and Housing advice",
       "agency": "Lewes Open Door",
       "category": "Signposting",
@@ -1077,13 +1109,14 @@
           "close": "13:30"
         }
       ],
+      "town": "lewes",
       "phone": "07985 418079",
       "email": "lewesopendoor@gmail.com",
       "website": "https://www.lewesopendoor.org",
       "notes": "Outreach services available as needed, also form filling, clothing, sleeping bags, etc; in emergency contact by phone or email."
     },
     {
-      "id": "library_library_services_36",
+      "id": "LIBRARY-EB",
       "name": "Library Services",
       "agency": "Library",
       "category": "Tech Access",
@@ -1126,12 +1159,13 @@
           "close": "17:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "0345 608 0196",
       "website": "https://www.eastsussex.gov.uk/libraries/local/locations/eastbourne",
       "notes": "Free access to computers and the internet, Free wifi"
     },
     {
-      "id": "matthew_25_mission_citizens_advice_bureau_service_37",
+      "id": "M25-CAB",
       "name": "Citizens Advice Bureau service",
       "agency": "Matthew 25 Mission",
       "category": "Advice",
@@ -1148,10 +1182,11 @@
           "open": "09:00",
           "close": "14:00"
         }
-      ]
+      ],
+      "town": "eastbourne"
     },
     {
-      "id": "matthew_25_mission_barber_38",
+      "id": "M25-BARBER",
       "name": "Barber",
       "agency": "Matthew 25 Mission",
       "category": "Haircut",
@@ -1168,13 +1203,14 @@
           "note": "09:20-12:00"
         }
       ],
+      "town": "eastbourne",
       "openingWeeks": [
         "skip_open_now"
       ],
       "notes": "Open last Friday of each month"
     },
     {
-      "id": "matthew_25_mission_m25_healthy_breakfast_and_healthy_lunc_39",
+      "id": "M25-MEALS",
       "name": "M25 Healthy Breakfast and Healthy Lunch",
       "agency": "Matthew 25 Mission",
       "category": "Meals",
@@ -1236,10 +1272,11 @@
           "open": "12:30",
           "close": "13:30"
         }
-      ]
+      ],
+      "town": "eastbourne"
     },
     {
-      "id": "matthew_25_mission_tech_resort_40",
+      "id": "M25-TECH",
       "name": "Tech Resort",
       "agency": "Matthew 25 Mission",
       "category": "Tech Access",
@@ -1256,13 +1293,14 @@
           "note": "10:00-11:30"
         }
       ],
+      "town": "eastbourne",
       "openingWeeks": [
         "week1"
       ],
       "notes": "Open 1st Monday of each month"
     },
     {
-      "id": "probation_office_probation_contact_centre_41",
+      "id": "PROBATION-EB",
       "name": "Probation contact centre",
       "agency": "Probation Office",
       "category": "Legal",
@@ -1300,11 +1338,12 @@
           "close": "17:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01482 736717",
       "email": "KSSPSEastbourne@justice.gov.uk"
     },
     {
-      "id": "shinewater_community_fridge_shinewater_community_clothing_42",
+      "id": "SHINE-CLOTHING",
       "name": "Shinewater Community Clothing",
       "agency": "Shinewater Community Fridge",
       "category": "Clothing",
@@ -1337,12 +1376,13 @@
           "close": "15:30"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 463244",
       "email": "eheastbournehailshamseaford@eastsussex.gov.uk",
       "notes": "Fruit & veg, pay-what-you-can. Some clothing, books & toiletries available."
     },
     {
-      "id": "shinewater_community_fridge_shinewater_community_fridge_43",
+      "id": "SHINE-FRIDGE",
       "name": "Shinewater Community Fridge",
       "agency": "Shinewater Community Fridge",
       "category": "Food",
@@ -1375,12 +1415,13 @@
           "close": "15:30"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 463244",
       "email": "eheastbournehailshamseaford@eastsussex.gov.uk",
       "notes": "Fruit & veg, pay-what-you-can. Some clothing, books & toiletries available."
     },
     {
-      "id": "st_saviour_s_eastbourne_community_wellbeing_caf_44",
+      "id": "STSAV-CAFE",
       "name": "Community Wellbeing Café",
       "agency": "St Saviour's Eastbourne",
       "category": "Cafe",
@@ -1398,11 +1439,12 @@
           "close": "16:00"
         }
       ],
+      "town": "eastbourne",
       "website": "https://www.stsaviourseastbourne.org.uk/community-wellbeing-café",
       "notes": "A safe inclusive space for people with mental health challenges"
     },
     {
-      "id": "st_saviour_s_eastbourne_chat_stop_45",
+      "id": "STSAV-CHATSTOP",
       "name": "Chat-Stop",
       "agency": "St Saviour's Eastbourne",
       "category": "Refreshments",
@@ -1419,6 +1461,7 @@
           "note": "10:00-12:00"
         }
       ],
+      "town": "eastbourne",
       "openingWeeks": [
         "week2"
       ],
@@ -1426,7 +1469,7 @@
       "notes": "Open 2nd Saturday of each month. An opportunity to meet and chat with others over a cup of tea and coffee"
     },
     {
-      "id": "sussex_police_police_station_46",
+      "id": "POLICE-EB",
       "name": "Police station",
       "agency": "Sussex Police",
       "category": "Legal",
@@ -1469,11 +1512,12 @@
           "close": "17:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01273 470171",
       "website": "https://www.sussex.police.uk/area/your-area/sussex/eastbourne/"
     },
     {
-      "id": "tech_resort_tech_resort_47",
+      "id": "TECHRESORT-EB",
       "name": "Tech Resort",
       "agency": "Tech Resort",
       "category": "Tech Access",
@@ -1496,11 +1540,12 @@
           "close": "18:00"
         }
       ],
+      "town": "eastbourne",
       "website": "https://techresort.org/",
       "notes": "Tackling digital exclusion and sharing digital skills"
     },
     {
-      "id": "the_salvation_army_laundry_salvation_army_48",
+      "id": "SA-LAUNDRY",
       "name": "Laundry - Salvation Army",
       "agency": "The Salvation Army",
       "category": "Laundry",
@@ -1518,12 +1563,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323-640382",
       "email": "eastbourne@salvationarmy.org.uk",
       "notes": "Signposting to other agencies for help in finance and housing etc."
     },
     {
-      "id": "the_salvation_army_evening_meals_salvation_army_49",
+      "id": "SA-EVENING",
       "name": "Evening meals - Salvation Army",
       "agency": "The Salvation Army",
       "category": "Meals",
@@ -1546,11 +1592,12 @@
           "close": "19:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323-640382",
       "email": "eastbourne@salvationarmy.org.uk"
     },
     {
-      "id": "the_salvation_army_healthy_breakfast_salvation_army_50",
+      "id": "SA-BREAKFAST",
       "name": "Healthy Breakfast - Salvation Army",
       "agency": "The Salvation Army",
       "category": "Meals",
@@ -1568,12 +1615,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323-640382",
       "email": "eastbourne@salvationarmy.org.uk",
       "notes": "Signposting to other agencies for help in finance and housing etc."
     },
     {
-      "id": "the_salvation_army_showers_salvation_army_51",
+      "id": "SA-SHOWERS",
       "name": "Showers - Salvation Army",
       "agency": "The Salvation Army",
       "category": "Showers",
@@ -1591,12 +1639,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323-640382",
       "email": "eastbourne@salvationarmy.org.uk",
       "notes": "Signposting to other agencies for help in finance and housing etc."
     },
     {
-      "id": "the_salvation_army_signposting_salvation_army_52",
+      "id": "SA-SIGNPOST",
       "name": "Signposting - Salvation Army",
       "agency": "The Salvation Army",
       "category": "Signposting",
@@ -1614,12 +1663,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323-640382",
       "email": "eastbourne@salvationarmy.org.uk",
       "notes": "Signposting to other agencies for help in finance and housing etc."
     },
     {
-      "id": "vmc_beacon_practice_vmc_the_beacon_practice_53",
+      "id": "VMC-BEACON",
       "name": "VMC The Beacon Practice",
       "agency": "VMC Beacon Practice",
       "category": "Healthcare",
@@ -1657,12 +1707,13 @@
           "close": "17:30"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 407900",
       "email": "admin.vmc@nhs.net",
       "website": "https://www.victoriamedicalcentre.co.uk"
     },
     {
-      "id": "warming_up_the_homeless_wuth_takeaway_hot_food_and_snacks_54",
+      "id": "WUTH-TERMINUS",
       "name": "WUTH Takeaway Hot Food and Snacks",
       "agency": "Warming Up the Homeless",
       "category": "Meals",
@@ -1695,11 +1746,12 @@
           "close": "20:30"
         }
       ],
+      "town": "eastbourne",
       "email": "hello@wuth.org",
       "website": "https://wuth.org/"
     },
     {
-      "id": "warming_up_the_homeless_wuth_takeaway_hot_food_and_snacks_55",
+      "id": "WUTH-GRAND",
       "name": "WUTH Takeaway Hot Food and Snacks",
       "agency": "Warming Up the Homeless",
       "category": "Meals",
@@ -1732,11 +1784,12 @@
           "close": "20:30"
         }
       ],
+      "town": "eastbourne",
       "email": "hello@wuth.org",
       "website": "https://wuth.org/"
     },
     {
-      "id": "warming_up_the_homeless_wuth_evening_meal_56",
+      "id": "WUTH-ALLSOULS",
       "name": "WUTH Evening meal",
       "agency": "Warming Up the Homeless",
       "category": "Meals",
@@ -1754,11 +1807,12 @@
           "close": "19:00"
         }
       ],
+      "town": "eastbourne",
       "email": "hello@wuth.org",
       "website": "https://wuth.org/"
     },
     {
-      "id": "willingdon_trees_community_centre_community_fridge_pantry_57",
+      "id": "WILLTREES-PANTRY",
       "name": "Community Fridge & Pantry - Willingdon Trees",
       "agency": "Willingdon Trees Community Centre",
       "category": "Food",
@@ -1786,12 +1840,13 @@
           "close": "12:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 504438",
       "email": "hello@willingdontrees.org.uk",
       "notes": "Community fridge: 10 items £2. £1 Wed breakfast. Over-50s group Fridays."
     },
     {
-      "id": "ymca_downslink_group_ymca_eastbourne_foyer_58",
+      "id": "YMCA-FOYER",
       "name": "YMCA Eastbourne Foyer",
       "agency": "YMCA Downslink Group",
       "category": "Accommodation",
@@ -1839,12 +1894,13 @@
           "close": "17:00"
         }
       ],
+      "town": "eastbourne",
       "phone": "01323 735618",
       "website": "https://ymcadlg.org.uk",
       "notes": "Supported housing for single homeless young people aged 16–25."
     },
     {
-      "id": "ymca_downslink_group_ymca_transitional_accommodation_east_59",
+      "id": "YMCA-TRANS-EB",
       "name": "YMCA Transitional accommodation - Eastbourne",
       "agency": "YMCA Downslink Group",
       "category": "Accommodation",
@@ -1887,7 +1943,7 @@
       "notes": "Supported housing for single homeless young people aged 16–25."
     },
     {
-      "id": "ymca_downslink_group_ymca_transitional_accommodation_hail_60",
+      "id": "YMCA-TRANS-HAILSHAM",
       "name": "YMCA Transitional accommodation - Hailsham",
       "agency": "YMCA Downslink Group",
       "category": "Accommodation",
@@ -1935,6 +1991,7 @@
           "close": "17:00"
         }
       ],
+      "town": "hailsham",
       "phone": "01323 847900",
       "website": "https://ymcadlg.org.uk",
       "notes": "Supported housing for single homeless young people aged 16–25."
