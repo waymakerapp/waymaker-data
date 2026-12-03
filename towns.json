@@ -1,0 +1,52 @@
+[
+  {
+    "key": "eastbourne",
+    "label": "Eastbourne",
+    "center": {
+      "lat": 50.7981,
+      "lng": 0.2885
+    },
+    "zoom": 11.0,
+    "swepArea": "eastbourne"
+  },
+  {
+    "key": "hailsham",
+    "label": "Hailsham",
+    "center": {
+      "lat": 50.8627,
+      "lng": 0.2578
+    },
+    "zoom": 14.0,
+    "swepArea": "eastbourne"
+  },
+  {
+    "key": "lewes",
+    "label": "Lewes",
+    "center": {
+      "lat": 50.8742,
+      "lng": 0.0077
+    },
+    "zoom": 13.0,
+    "swepArea": "lewes"
+  },
+  {
+    "key": "newhaven",
+    "label": "Newhaven",
+    "center": {
+      "lat": 50.7924,
+      "lng": 0.0455
+    },
+    "zoom": 14.0,
+    "swepArea": "lewes"
+  },
+  {
+    "key": "seaford",
+    "label": "Seaford",
+    "center": {
+      "lat": 50.7714,
+      "lng": 0.102
+    },
+    "zoom": 14.0,
+    "swepArea": "lewes"
+  }
+]

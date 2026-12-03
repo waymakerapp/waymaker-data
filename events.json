@@ -1,0 +1,631 @@
+{
+  "version": "202612031424",
+  "generated": "2026-12-03T14:24:55Z",
+  "info": {
+    "title": "Christmas & New Year 2026–27",
+    "notice": "Reduced services over Christmas. RSPaR support (outreach, move-on, health, ASC and CGL) is limited until Mon 4 Jan 2027. For other help, ask the organisations listed during their opening times.",
+    "showFrom": "2026-12-01",
+    "hideAfter": "2027-01-03"
+  },
+  "events": [
+    {
+      "id": "2026-12-21_0800_m25_meals",
+      "date": "2026-12-21",
+      "start": "08:00",
+      "end": "10:00",
+      "title": "Eat-in breakfast",
+      "category": "Meals",
+      "agency": "Matthew 25 Mission",
+      "venue": "Brodie Hall, Christ Church",
+      "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "coordinates": {
+        "lat": 50.7744799,
+        "lng": 0.2965845
+      },
+      "format": "Eat-in",
+      "serviceId": "M25-MEALS",
+      "town": "eastbourne"
+    },
+    {
+      "id": "2026-12-21_1230_m25_meals",
+      "date": "2026-12-21",
+      "start": "12:30",
+      "end": "13:30",
+      "title": "Eat-in lunch",
+      "category": "Meals",
+      "agency": "Matthew 25 Mission",
+      "venue": "Brodie Hall, Christ Church",
+      "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "coordinates": {
+        "lat": 50.7744799,
+        "lng": 0.2965845
+      },
+      "format": "Eat-in",
+      "serviceId": "M25-MEALS",
+      "town": "eastbourne"
+    },
+    {
+      "id": "2026-12-21_1800_sa_evening",
+      "date": "2026-12-21",
+      "start": "18:00",
+      "end": "19:00",
+      "title": "Eat-in two-course hot meal",
+      "category": "Meals",
+      "agency": "The Salvation Army",
+      "venue": "The Salvation Army Citadel",
+      "address": "141, Langney Road Eastbourne, BN22 8AG",
+      "coordinates": {
+        "lat": 50.7712871,
+        "lng": 0.2929358
+      },
+      "format": "Eat-in",
+      "serviceId": "SA-EVENING",
+      "town": "eastbourne",
+      "phone": "01323-640382",
+      "email": "eastbourne@salvationarmy.org.uk"
+    },
+    {
+      "id": "2026-12-21_1930_wuth_grand",
+      "date": "2026-12-21",
+      "start": "19:30",
+      "end": "21:30",
+      "title": "Takeaway hot food & snacks",
+      "category": "Meals",
+      "agency": "Warming Up the Homeless",
+      "venue": "WUTH evening round (first stop: Opposite The Grand Hotel)",
+      "address": "Opposite The Grand Hotel, King Edward's Parade, Eastbourne BN21 4EQ",
+      "coordinates": {
+        "lat": 50.76034,
+        "lng": 0.284133
+      },
+      "format": "Takeaway",
+      "serviceId": "WUTH-GRAND",
+      "town": "eastbourne",
+      "email": "hello@wuth.org",
+      "website": "https://wuth.org/",
+      "notes": "WUTH evening round. Stops (in order): Opposite The Grand Hotel, Bandstand, Terminus Road, Train Station, Jevington Gardens. Times at each stop vary."
+    },
+    {
+      "id": "2026-12-22_0800_m25_meals",
+      "date": "2026-12-22",
+      "start": "08:00",
+      "end": "10:00",
+      "title": "Eat-in breakfast",
+      "category": "Meals",
+      "agency": "Matthew 25 Mission",
+      "venue": "Brodie Hall, Christ Church",
+      "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "coordinates": {
+        "lat": 50.7744799,
+        "lng": 0.2965845
+      },
+      "format": "Eat-in",
+      "serviceId": "M25-MEALS",
+      "town": "eastbourne"
+    },
+    {
+      "id": "2026-12-22_1230_m25_meals",
+      "date": "2026-12-22",
+      "start": "12:30",
+      "end": "13:30",
+      "title": "Eat-in lunch",
+      "category": "Meals",
+      "agency": "Matthew 25 Mission",
+      "venue": "Brodie Hall, Christ Church",
+      "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "coordinates": {
+        "lat": 50.7744799,
+        "lng": 0.2965845
+      },
+      "format": "Eat-in",
+      "serviceId": "M25-MEALS",
+      "town": "eastbourne"
+    },
+    {
+      "id": "2026-12-22_1930_wuth_grand",
+      "date": "2026-12-22",
+      "start": "19:30",
+      "end": "21:30",
+      "title": "Takeaway hot food & snacks",
+      "category": "Meals",
+      "agency": "Warming Up the Homeless",
+      "venue": "WUTH evening round (first stop: Opposite The Grand Hotel)",
+      "address": "Opposite The Grand Hotel, King Edward's Parade, Eastbourne BN21 4EQ",
+      "coordinates": {
+        "lat": 50.76034,
+        "lng": 0.284133
+      },
+      "format": "Takeaway",
+      "serviceId": "WUTH-GRAND",
+      "town": "eastbourne",
+      "email": "hello@wuth.org",
+      "website": "https://wuth.org/",
+      "notes": "WUTH evening round. Stops (in order): Opposite The Grand Hotel, Bandstand, Terminus Road, Train Station, Jevington Gardens. Times at each stop vary."
+    },
+    {
+      "id": "2026-12-23_0800_m25_meals",
+      "date": "2026-12-23",
+      "start": "08:00",
+      "end": "10:00",
+      "title": "Eat-in breakfast",
+      "category": "Meals",
+      "agency": "Matthew 25 Mission",
+      "venue": "Brodie Hall, Christ Church",
+      "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "coordinates": {
+        "lat": 50.7744799,
+        "lng": 0.2965845
+      },
+      "format": "Eat-in",
+      "serviceId": "M25-MEALS",
+      "town": "eastbourne"
+    },
+    {
+      "id": "2026-12-23_1230_m25_meals",
+      "date": "2026-12-23",
+      "start": "12:30",
+      "end": "13:30",
+      "title": "Eat-in lunch",
+      "category": "Meals",
+      "agency": "Matthew 25 Mission",
+      "venue": "Brodie Hall, Christ Church",
+      "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "coordinates": {
+        "lat": 50.7744799,
+        "lng": 0.2965845
+      },
+      "format": "Eat-in",
+      "serviceId": "M25-MEALS",
+      "town": "eastbourne"
+    },
+    {
+      "id": "2026-12-23_1930_feedb_terminus",
+      "date": "2026-12-23",
+      "start": "19:30",
+      "end": "20:30",
+      "title": "Takeaway hot food, snacks & clothing",
+      "category": "Meals",
+      "agency": "Feedbourners",
+      "venue": "Outside Tall Guy Coffee Co",
+      "address": "69 Terminus Road, Eastbourne, BN21 3NJ",
+      "coordinates": {
+        "lat": 50.7685721810407,
+        "lng": 0.284338868425049
+      },
+      "format": "Takeaway",
+      "serviceId": "FEEDB-TERMINUS",
+      "town": "eastbourne",
+      "email": "feedbourners@gmail.com",
+      "website": "https://www.facebook.com/p/Feedbourners-100068130840696/"
+    },
+    {
+      "id": "2026-12-24_0800_m25_meals",
+      "date": "2026-12-24",
+      "start": "08:00",
+      "end": "10:00",
+      "title": "Eat-in breakfast",
+      "category": "Meals",
+      "agency": "Matthew 25 Mission",
+      "venue": "Brodie Hall, Christ Church",
+      "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "coordinates": {
+        "lat": 50.7744799,
+        "lng": 0.2965845
+      },
+      "format": "Eat-in",
+      "serviceId": "M25-MEALS",
+      "town": "eastbourne"
+    },
+    {
+      "id": "2026-12-24_1230_m25_meals",
+      "date": "2026-12-24",
+      "start": "12:30",
+      "end": "13:30",
+      "title": "Eat-in lunch",
+      "category": "Meals",
+      "agency": "Matthew 25 Mission",
+      "venue": "Brodie Hall, Christ Church",
+      "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "coordinates": {
+        "lat": 50.7744799,
+        "lng": 0.2965845
+      },
+      "format": "Eat-in",
+      "serviceId": "M25-MEALS",
+      "town": "eastbourne"
+    },
+    {
+      "id": "2026-12-24_1930_wuth_grand",
+      "date": "2026-12-24",
+      "start": "19:30",
+      "end": "20:30",
+      "title": "Takeaway hot food, snacks & Christmas Day breakfast",
+      "category": "Meals",
+      "agency": "Warming Up the Homeless",
+      "venue": "Opposite The Grand Hotel",
+      "address": "Opposite The Grand Hotel, King Edward's Parade, Eastbourne BN21 4EQ",
+      "coordinates": {
+        "lat": 50.76034,
+        "lng": 0.284133
+      },
+      "format": "Takeaway",
+      "serviceId": "WUTH-GRAND",
+      "town": "eastbourne",
+      "email": "hello@wuth.org",
+      "website": "https://wuth.org/"
+    },
+    {
+      "id": "2026-12-25_1800_sa_evening",
+      "date": "2026-12-25",
+      "start": "18:00",
+      "end": "19:00",
+      "title": "Eat-in two-course hot meal",
+      "category": "Meals",
+      "agency": "The Salvation Army",
+      "venue": "The Salvation Army Citadel",
+      "address": "141, Langney Road Eastbourne, BN22 8AG",
+      "coordinates": {
+        "lat": 50.7712871,
+        "lng": 0.2929358
+      },
+      "format": "Eat-in",
+      "serviceId": "SA-EVENING",
+      "town": "eastbourne",
+      "phone": "01323-640382",
+      "email": "eastbourne@salvationarmy.org.uk"
+    },
+    {
+      "id": "2026-12-26_1930_wuth_grand",
+      "date": "2026-12-26",
+      "start": "19:30",
+      "end": "20:30",
+      "title": "Takeaway hot food & snacks",
+      "category": "Meals",
+      "agency": "Warming Up the Homeless",
+      "venue": "Opposite The Grand Hotel",
+      "address": "Opposite The Grand Hotel, King Edward's Parade, Eastbourne BN21 4EQ",
+      "coordinates": {
+        "lat": 50.76034,
+        "lng": 0.284133
+      },
+      "format": "Takeaway",
+      "serviceId": "WUTH-GRAND",
+      "town": "eastbourne",
+      "email": "hello@wuth.org",
+      "website": "https://wuth.org/"
+    },
+    {
+      "id": "2026-12-27_1600_wuth_allsouls",
+      "date": "2026-12-27",
+      "start": "16:00",
+      "end": "18:30",
+      "title": "Supper Club: eat-in hot meal",
+      "category": "Meals",
+      "agency": "Warming Up the Homeless",
+      "venue": "All Souls Church Hall",
+      "address": "All Souls Church Hall, Wellesley Rd, BN21 3RJ",
+      "coordinates": {
+        "lat": 50.7705183,
+        "lng": 0.2882507
+      },
+      "format": "Eat-in",
+      "serviceId": "WUTH-ALLSOULS",
+      "town": "eastbourne",
+      "email": "hello@wuth.org",
+      "website": "https://wuth.org/"
+    },
+    {
+      "id": "2026-12-28_1800_sa_evening",
+      "date": "2026-12-28",
+      "start": "18:00",
+      "end": "19:00",
+      "title": "Eat-in two-course hot meal",
+      "category": "Meals",
+      "agency": "The Salvation Army",
+      "venue": "The Salvation Army Citadel",
+      "address": "141, Langney Road Eastbourne, BN22 8AG",
+      "coordinates": {
+        "lat": 50.7712871,
+        "lng": 0.2929358
+      },
+      "format": "Eat-in",
+      "serviceId": "SA-EVENING",
+      "town": "eastbourne",
+      "phone": "01323-640382",
+      "email": "eastbourne@salvationarmy.org.uk"
+    },
+    {
+      "id": "2026-12-28_1930_wuth_grand",
+      "date": "2026-12-28",
+      "start": "19:30",
+      "end": "21:30",
+      "title": "Takeaway hot food & snacks",
+      "category": "Meals",
+      "agency": "Warming Up the Homeless",
+      "venue": "WUTH evening round (first stop: Opposite The Grand Hotel)",
+      "address": "Opposite The Grand Hotel, King Edward's Parade, Eastbourne BN21 4EQ",
+      "coordinates": {
+        "lat": 50.76034,
+        "lng": 0.284133
+      },
+      "format": "Takeaway",
+      "serviceId": "WUTH-GRAND",
+      "town": "eastbourne",
+      "email": "hello@wuth.org",
+      "website": "https://wuth.org/",
+      "notes": "WUTH evening round. Stops (in order): Opposite The Grand Hotel, Bandstand, Terminus Road, Train Station, Jevington Gardens. Times at each stop vary."
+    },
+    {
+      "id": "2026-12-29_0800_m25_meals",
+      "date": "2026-12-29",
+      "start": "08:00",
+      "end": "10:00",
+      "title": "Eat-in breakfast",
+      "category": "Meals",
+      "agency": "Matthew 25 Mission",
+      "venue": "Brodie Hall, Christ Church",
+      "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "coordinates": {
+        "lat": 50.7744799,
+        "lng": 0.2965845
+      },
+      "format": "Eat-in",
+      "serviceId": "M25-MEALS",
+      "town": "eastbourne"
+    },
+    {
+      "id": "2026-12-29_1230_m25_meals",
+      "date": "2026-12-29",
+      "start": "12:30",
+      "end": "13:30",
+      "title": "Eat-in lunch",
+      "category": "Meals",
+      "agency": "Matthew 25 Mission",
+      "venue": "Brodie Hall, Christ Church",
+      "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "coordinates": {
+        "lat": 50.7744799,
+        "lng": 0.2965845
+      },
+      "format": "Eat-in",
+      "serviceId": "M25-MEALS",
+      "town": "eastbourne"
+    },
+    {
+      "id": "2026-12-29_1930_wuth_grand",
+      "date": "2026-12-29",
+      "start": "19:30",
+      "end": "21:30",
+      "title": "Takeaway hot food & snacks",
+      "category": "Meals",
+      "agency": "Warming Up the Homeless",
+      "venue": "WUTH evening round (first stop: Opposite The Grand Hotel)",
+      "address": "Opposite The Grand Hotel, King Edward's Parade, Eastbourne BN21 4EQ",
+      "coordinates": {
+        "lat": 50.76034,
+        "lng": 0.284133
+      },
+      "format": "Takeaway",
+      "serviceId": "WUTH-GRAND",
+      "town": "eastbourne",
+      "email": "hello@wuth.org",
+      "website": "https://wuth.org/",
+      "notes": "WUTH evening round. Stops (in order): Opposite The Grand Hotel, Bandstand, Terminus Road, Train Station, Jevington Gardens. Times at each stop vary."
+    },
+    {
+      "id": "2026-12-30_0800_m25_meals",
+      "date": "2026-12-30",
+      "start": "08:00",
+      "end": "10:00",
+      "title": "Eat-in breakfast",
+      "category": "Meals",
+      "agency": "Matthew 25 Mission",
+      "venue": "Brodie Hall, Christ Church",
+      "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "coordinates": {
+        "lat": 50.7744799,
+        "lng": 0.2965845
+      },
+      "format": "Eat-in",
+      "serviceId": "M25-MEALS",
+      "town": "eastbourne"
+    },
+    {
+      "id": "2026-12-30_1230_m25_meals",
+      "date": "2026-12-30",
+      "start": "12:30",
+      "end": "13:30",
+      "title": "Eat-in lunch",
+      "category": "Meals",
+      "agency": "Matthew 25 Mission",
+      "venue": "Brodie Hall, Christ Church",
+      "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "coordinates": {
+        "lat": 50.7744799,
+        "lng": 0.2965845
+      },
+      "format": "Eat-in",
+      "serviceId": "M25-MEALS",
+      "town": "eastbourne"
+    },
+    {
+      "id": "2026-12-30_1930_feedb_terminus",
+      "date": "2026-12-30",
+      "start": "19:30",
+      "end": "20:30",
+      "title": "Takeaway hot food, snacks & clothing",
+      "category": "Meals",
+      "agency": "Feedbourners",
+      "venue": "Outside Tall Guy Coffee Co",
+      "address": "69 Terminus Road, Eastbourne, BN21 3NJ",
+      "coordinates": {
+        "lat": 50.7685721810407,
+        "lng": 0.284338868425049
+      },
+      "format": "Takeaway",
+      "serviceId": "FEEDB-TERMINUS",
+      "town": "eastbourne",
+      "email": "feedbourners@gmail.com",
+      "website": "https://www.facebook.com/p/Feedbourners-100068130840696/"
+    },
+    {
+      "id": "2026-12-31_0800_m25_meals",
+      "date": "2026-12-31",
+      "start": "08:00",
+      "end": "10:00",
+      "title": "Eat-in breakfast",
+      "category": "Meals",
+      "agency": "Matthew 25 Mission",
+      "venue": "Brodie Hall, Christ Church",
+      "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "coordinates": {
+        "lat": 50.7744799,
+        "lng": 0.2965845
+      },
+      "format": "Eat-in",
+      "serviceId": "M25-MEALS",
+      "town": "eastbourne"
+    },
+    {
+      "id": "2026-12-31_1230_m25_meals",
+      "date": "2026-12-31",
+      "start": "12:30",
+      "end": "13:30",
+      "title": "Eat-in lunch",
+      "category": "Meals",
+      "agency": "Matthew 25 Mission",
+      "venue": "Brodie Hall, Christ Church",
+      "address": "Brodie Hall, Christchurch, Seaside, Eastbourne, BN22 7NN",
+      "coordinates": {
+        "lat": 50.7744799,
+        "lng": 0.2965845
+      },
+      "format": "Eat-in",
+      "serviceId": "M25-MEALS",
+      "town": "eastbourne"
+    },
+    {
+      "id": "2026-12-31_1930_wuth_grand",
+      "date": "2026-12-31",
+      "start": "19:30",
+      "end": "20:30",
+      "title": "Takeaway hot food, snacks & New Year's Day breakfast bags",
+      "category": "Meals",
+      "agency": "Warming Up the Homeless",
+      "venue": "WUTH evening round (first stop: Opposite The Grand Hotel)",
+      "address": "Opposite The Grand Hotel, King Edward's Parade, Eastbourne BN21 4EQ",
+      "coordinates": {
+        "lat": 50.76034,
+        "lng": 0.284133
+      },
+      "format": "Takeaway",
+      "serviceId": "WUTH-GRAND",
+      "town": "eastbourne",
+      "email": "hello@wuth.org",
+      "website": "https://wuth.org/",
+      "notes": "WUTH evening round. Stops (in order): Opposite The Grand Hotel, Bandstand, Terminus Road, Train Station, Jevington Gardens. Times at each stop vary."
+    },
+    {
+      "id": "2027-01-01_1800_sa_evening",
+      "date": "2027-01-01",
+      "start": "18:00",
+      "end": "19:00",
+      "title": "Eat-in two-course hot meal",
+      "category": "Meals",
+      "agency": "The Salvation Army",
+      "venue": "The Salvation Army Citadel",
+      "address": "141, Langney Road Eastbourne, BN22 8AG",
+      "coordinates": {
+        "lat": 50.7712871,
+        "lng": 0.2929358
+      },
+      "format": "Eat-in",
+      "serviceId": "SA-EVENING",
+      "town": "eastbourne",
+      "phone": "01323-640382",
+      "email": "eastbourne@salvationarmy.org.uk"
+    },
+    {
+      "id": "2027-01-02_1000_kwt_dropin",
+      "date": "2027-01-02",
+      "start": "10:00",
+      "end": "13:00",
+      "title": "Drop-in: hot/cold snacks & drinks",
+      "category": "Refreshments",
+      "agency": "Kingdom Way Trust",
+      "venue": "The Way (Weekend Drop-In)",
+      "address": "The Way, 91-93 Seaside Road, Eastbourne, BN21 3PL",
+      "coordinates": {
+        "lat": 50.7682741,
+        "lng": 0.2912615
+      },
+      "format": "Drop-in",
+      "serviceId": "KWT-DROPIN",
+      "town": "eastbourne",
+      "phone": "07522 552117",
+      "email": "theway@kingdomwaytrust.org",
+      "website": "https://www.kingdomwaytrust.org/the-way"
+    },
+    {
+      "id": "2027-01-02_1930_wuth_grand",
+      "date": "2027-01-02",
+      "start": "19:30",
+      "end": "20:30",
+      "title": "Takeaway hot food & snacks",
+      "category": "Meals",
+      "agency": "Warming Up the Homeless",
+      "venue": "Opposite The Grand Hotel",
+      "address": "Opposite The Grand Hotel, King Edward's Parade, Eastbourne BN21 4EQ",
+      "coordinates": {
+        "lat": 50.76034,
+        "lng": 0.284133
+      },
+      "format": "Takeaway",
+      "serviceId": "WUTH-GRAND",
+      "town": "eastbourne",
+      "email": "hello@wuth.org",
+      "website": "https://wuth.org/"
+    },
+    {
+      "id": "2027-01-03_1000_kwt_dropin",
+      "date": "2027-01-03",
+      "start": "10:00",
+      "end": "13:00",
+      "title": "Drop-in: hot/cold snacks & drinks",
+      "category": "Refreshments",
+      "agency": "Kingdom Way Trust",
+      "venue": "The Way (Weekend Drop-In)",
+      "address": "The Way, 91-93 Seaside Road, Eastbourne, BN21 3PL",
+      "coordinates": {
+        "lat": 50.7682741,
+        "lng": 0.2912615
+      },
+      "format": "Drop-in",
+      "serviceId": "KWT-DROPIN",
+      "town": "eastbourne",
+      "phone": "07522 552117",
+      "email": "theway@kingdomwaytrust.org",
+      "website": "https://www.kingdomwaytrust.org/the-way"
+    },
+    {
+      "id": "2027-01-03_1930_wuth_allsouls",
+      "date": "2027-01-03",
+      "start": "19:30",
+      "end": "20:30",
+      "title": "Takeaway hot food & snacks",
+      "category": "Meals",
+      "agency": "Warming Up the Homeless",
+      "venue": "All Souls Church Hall",
+      "address": "All Souls Church Hall, Wellesley Rd, BN21 3RJ",
+      "coordinates": {
+        "lat": 50.7705183,
+        "lng": 0.2882507
+      },
+      "format": "Takeaway",
+      "serviceId": "WUTH-ALLSOULS",
+      "town": "eastbourne",
+      "email": "hello@wuth.org",
+      "website": "https://wuth.org/"
+    }
+  ]
+}
