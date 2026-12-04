@@ -33,10 +33,10 @@
     "key": "newhaven",
     "label": "Newhaven",
     "center": {
-      "lat": 50.7924,
-      "lng": 0.0455
+      "lat": 50.7951,
+      "lng": 0.0529
     },
-    "zoom": 14.0,
+    "zoom": 12.0,
     "swepArea": "lewes"
   },
   {
