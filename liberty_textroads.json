@@ -4642,9 +4642,9 @@
         "text-letter-spacing": 0.05
       },
       "paint": {
-        "text-color": "#ffffff",
-        "text-halo-color": "#2f6b3a",
-        "text-halo-width": 3,
+        "text-color": "#1a1a1a",
+        "text-halo-color": "#ffffff",
+        "text-halo-width": 3.5,
         "text-halo-blur": 0
       }
     },
@@ -5647,6 +5647,6 @@
     }
   ],
   "metadata": {
-    "waymaker:patch": "Dec 2026: road numbers drawn as text (no road-sign pictures) to avoid wrong sign images on iPhone"
+    "waymaker:patch": "Dec 2026: road numbers drawn as black text on a white outline (no road-sign pictures) to avoid wrong sign images on iPhone"
   }
 }
